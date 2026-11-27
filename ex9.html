@@ -1,0 +1,304 @@
+<html>
+<title>我的美食</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Karma">
+
+<style>
+body,h1,h2,h3,h4,h5,h6 {
+  font-family:"Karma",sans-serif
+}
+
+.w3-bar-block .w3-bar-item {
+  padding:20px
+}
+</style>
+
+<body {
+            background-color: lavender;
+            font-family: "微軟正黑體", sans-serif;
+            width: 100%;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+<!-- Sidebar -->
+
+<nav class="w3-sidebar w3-bar-block w3-card w3-top w3-xlarge w3-animate-left"
+style="display:none;z-index:2;width:40%;min-width:300px"
+id="mySidebar">
+
+<a href="javascript:void(0)"
+onclick="w3_close()"
+class="w3-bar-item w3-button">
+Close Menu </a>
+
+<a href="#food"
+onclick="w3_close()"
+class="w3-bar-item w3-button">
+Food </a>
+
+<a href="#about"
+onclick="w3_close()"
+class="w3-bar-item w3-button">
+About </a>
+
+</nav>
+
+<!-- Top Menu -->
+
+<div class="w3-top">
+
+  <div class="w3-flex w3-white w3-xlarge"
+  style="max-width:1200px;margin:auto;align-items:center">
+
+<button class="w3-button w3-padding-16"
+onclick="w3_open()">
+☰
+</button>
+
+<div class="w3-padding-16 w3-center" style="flex:1">
+我的美食
+</div>
+
+<div class="w3-padding-16">
+Mail
+</div>
+
+  </div>
+
+</div>
+
+<!-- Page Content -->
+
+<main class="w3-content w3-padding"
+style="max-width:1200px;margin-top:100px">
+
+<!-- Food Grid -->
+
+<div id="food"
+class="w3-grid w3-center w3-padding-16"
+style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+
+  <article>
+    <img src="sandwich.jpg"
+    alt="Sandwich"
+    style="width:100%">
+
+<h3>完美三明治，真正的紐約經典</h3>
+
+<p>
+1. 外脆內軟，搭配濃郁起司，是早餐必吃的美味。
+</p>
+
+
+  </article>
+
+  <article>
+    <img src="steak.jpg"
+    alt="Steak"
+    style="width:100%">
+
+<h3>完美的牛排</h3>
+
+<p>
+香氣四溢的肉汁，入口即化，超級滿足！
+</p>
+
+  </article>
+
+  <article>
+    <img src="cherries.jpg"
+    alt="Cherries"
+    style="width:100%">
+
+
+<h3>新鮮鮮美的櫻桃</h3>
+
+<p>酸甜多汁，再是夏天最好吃的點心！</p>
+
+
+  </article>
+
+  <article>
+    <img src="wine.jpg"
+    alt="Pasta and Wine"
+    style="width:100%">
+
+<h3>義大利麵與紅酒</h3>
+
+<p>義式經典，優雅又美味。</p>
+
+
+  </article>
+
+  <article>
+    <img src="popsicle.jpg"
+    alt="Popsicle"
+    style="width:100%">
+
+
+<h3>夏天只要一支冰棒</h3>
+
+<p>酸甜沁涼的滋味，是炎炎夏日最消暑的幸福享受！</p>
+
+
+  </article>
+
+  <article>
+    <img src="salmon.jpg"
+    alt="Salmon"
+    style="width:100%">
+
+
+<h3>養顏香煎鮭魚</h3>
+
+<p>
+2. 鮮嫩多汁的鮭魚搭配清爽蔬食，美味與營養一次滿足。
+</p>
+
+
+  </article>
+
+  <article>
+    <img src="sandwich.jpg"
+    alt="Sandwich"
+    style="width:100%">
+
+
+<h3>完美總匯三明治</h3>
+
+<p>
+3. 層層堆疊的豐富餡料，每一口都是最經典的美式風味。</p>
+
+
+  </article>
+
+  <article>
+    <img src="croissant.jpg"
+    alt="Croissant"
+    style="width:100%">
+
+<h3>法式經典可頌</h3>
+<p> 1. 金黃酥脆的層次口感，搭配濃郁咖啡，享受悠閒的法式時光。
+</p>
+
+  </article>
+
+</div>
+
+<!-- Pagination -->
+
+<div class="w3-center w3-padding-32">
+  <div class="w3-bar">
+    <a href="#" class="w3-bar-item w3-button w3-hover-black">«</a>
+    <a href="#" class="w3-bar-item w3-black w3-button">1</a>
+    <a href="#" class="w3-bar-item w3-button w3-hover-black">2</a>
+    <a href="#" class="w3-bar-item w3-button w3-hover-black">3</a>
+    <a href="#" class="w3-bar-item w3-button w3-hover-black">4</a>
+    <a href="#" class="w3-bar-item w3-button w3-hover-black">»</a>
+  </div>
+</div>
+
+<hr id="about">
+
+<!-- About -->
+Lorem
+<section class="w3-container w3-padding-32 w3-center">
+
+  <h3>關於我</h3>
+
+<img src="666.jpg"
+alt="The Food Man"
+style="display:block;margin:auto;width:100%;max-width:800px">
+
+  <div class="w3-padding-32">
+
+<h4><b></b></h4>
+
+<h6><i>With Passion For Real, Good Food</i></h6>
+
+<p>
+
+</p>
+
+  </div>
+
+</section>
+
+<hr>
+
+<!-- Footer -->
+
+<footer class="w3-grid w3-padding-32"
+style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:32px">
+
+  <div>
+
+<h3>地址</h3>
+
+<p>
+南台街67號
+</p>
+
+
+
+
+  </div>
+
+  <div>
+
+<h3>電話</h3>
+
+<ul class="w3-ul w3-hoverable">
+
+
+
+    <span class="w3-large">0976160416</span><br>
+    
+  </li>
+
+  
+
+</ul>
+
+  </div>
+
+  <div class="w3-serif">
+
+<h3>POPULAR TAGS</h3>
+<p>
+  <span class="w3-tag w3-black w3-margin-bottom">Travel</span>
+  <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">New York</span>
+  <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">Dinner</span>
+  <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">Salmon</span>
+  <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">France</span>
+  <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">Drinks</span>
+  <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">Ideas</span>
+  <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">Flavors</span>
+  <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">Cuisine</span>
+  <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">Chicken</span>
+  <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">Dressing</span>
+  <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">Fried</span>
+  <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">Fish</span>
+  <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">Duck</span>
+</p>
+
+</div>
+
+</footer>
+
+</main>
+
+<script>
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+}
+
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+}
+</script>
+
+</body>
+</html>
