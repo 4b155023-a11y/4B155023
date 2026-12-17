@@ -1,0 +1,144 @@
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>網路商城訂購表單</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #f2f2f2;
+text-align: center;
+}
+
+marquee {
+background-color: #333;
+color: rgb(203, 48, 48);
+padding: 8px;
+margin-bottom: 20px;
+}
+
+table {
+margin: auto;
+border-collapse: collapse;
+width: 80%;
+background-color: white;
+}
+
+th, td {
+border: 1px solid #666;
+padding: 10px;
+text-align: center;
+}
+
+th {
+background-color: #cce5ff;
+}
+
+img {
+width: 120px;
+height: 120px;
+object-fit: cover;
+}
+
+tfoot td {
+background-color: #c1aa5d;
+font-weight: bold;
+}
+
+.submit-btn {
+margin: 20px;
+padding: 10px 25px;
+font-size: 16px;
+}
+
+footer {
+background-color: #ddd;
+padding: 10px;
+margin-top: 30px;
+}
+</style>
+
+<script>
+function updateTotal() {
+let prices = document.getElementsByClassName("price");
+let qtys = document.getElementsByClassName("qty");
+let subtotals = document.getElementsByClassName("subtotal");
+
+let total = 0;
+
+for (let i = 0; i < prices.length; i++) {
+let price = parseInt(prices[i].innerText);
+let qty = parseInt(qtys[i].value);
+let subtotal = price * qty;
+subtotals[i].innerText = subtotal;
+total += subtotal;
+}
+
+document.getElementById("total").innerText = total;
+}
+</script>
+</head>
+
+<body>
+
+<!-- 跑馬燈 -->
+<marquee>歡迎光臨我的網路商城，滿額有贈品！</marquee>
+
+<h1>網路商城訂購表單</h1>
+
+<form>
+<table>
+<tr>
+<th>品名</th>
+<th>圖片</th>
+<th>單價</th>
+<th>數量</th>
+<th>小計</th>
+</tr>
+
+<tr>
+<td>無線藍牙耳機</td>
+<td><img src="耳機.jpg"></td>
+<td class="price">4500</td>
+<td>
+<input type="number" class="qty" min="0" max="999" value="0" onchange="updateTotal()">
+</td>
+<td class="subtotal">0</td>
+</tr>
+
+<tr>
+<td>運動水壺</td>
+<td><img src="水壺.jpg"></td>
+<td class="price">3500</td>
+<td>
+<input type="number" class="qty" min="0" max="999" value="0" onchange="updateTotal()">
+</td>
+<td class="subtotal">0</td>
+</tr>
+
+<tr>
+<td>行動電源</td>
+<td><img src="行充.jpg"></td>
+<td class="price">1200</td>
+<td>
+<input type="number" class="qty" min="0" max="999" value="0" onchange="updateTotal()">
+</td>
+<td class="subtotal">0</td>
+</tr>
+
+<tfoot>
+<tr>
+<td colspan="4">合計</td>
+<td id="total">0</td>
+</tr>
+</tfoot>
+</table>
+
+<input type="submit" value="提交" class="submit-btn">
+</form>
+
+<footer>
+學號：4B155023　姓名：范名凱
+</footer>
+
+</body>
+</html>
